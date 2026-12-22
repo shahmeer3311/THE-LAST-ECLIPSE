@@ -1,0 +1,6 @@
+{
+  "name": "Inkbound: The Forgotten Kingdom",
+  "description": "Phase 1 stylized 3D Japanese dark fantasy shrine courtyard environment built in Three.js with crimson moonlight, autumn maple trees, weathered temple architecture, atmospheric mist, and free-flying inspection camera.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
